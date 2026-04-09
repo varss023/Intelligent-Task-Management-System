@@ -1,0 +1,108 @@
+
+.analytics-page {
+  padding: 30px;
+  background-color: #b0caf3;
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, sans-serif;
+  background: url("../assets/Designer.png") no-repeat center center/cover;
+  position: relative;
+}
+
+
+.analytics-page h1 {
+  font-size: 26px;
+  font-weight: 600;
+  margin-bottom: 25px;
+  color: #ffffff;
+}
+
+
+.analytics-box {
+  background: rgba(255, 255, 255, 0.2);
+  backdrop-filter: blur(10px);
+  -webkit-backdrop-filter: blur(10px);
+  padding: 24px;
+  border-radius: 10px;
+  margin-bottom: 25px;
+  box-shadow: 0 6px 18px rgba(0, 0, 0, 0.06);
+}
+
+
+.analytics-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 18px;
+}
+
+
+.analytics-grid div {
+  background: #f8f9fc;
+  padding: 15px;
+  border-radius: 8px;
+  font-size: 15px;
+  font-weight: 500;
+  color: #333;
+  border-left: 4px solid #0b3d66;
+}
+
+
+.analytics-grid div span {
+  font-weight: 700;
+  color: #0b3d66;
+}
+
+
+.analytics-box h3 {
+  font-size: 18px;
+  font-weight: 600;
+  margin-bottom: 15px;
+  color: #fef9f9;
+}
+
+
+.progress-bar {
+  width: 100%;
+  height: 22px;
+  background-color: #e5e7eb;
+  border-radius: 20px;
+  overflow: hidden;
+  margin-top: 10px;
+}
+
+
+.progress-fill {
+  height: 100%;
+  background: linear-gradient(90deg, #22c55e, #16a34a);
+  text-align: center;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 22px;
+  transition: width 0.4s ease;
+}
+
+
+.analytics-box p {
+  font-size: 13px;
+  color: #f8f0f0;
+  margin-top: 8px;
+}
+
+
+.back-btn {
+  display: inline-block;
+  margin-top: 10px;
+  padding: 6px 14px;
+  font-size: 13px;
+  border-radius: 6px;
+  border: 1px solid #ccc;
+  background-color: #ffffff;
+  cursor: pointer;
+}
+
+.back-btn:hover {
+  background-color: #f3f4f6;
+}
+.analytics-page h2 {
+  color: #ffffff;
+}

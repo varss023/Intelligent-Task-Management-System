@@ -1,0 +1,107 @@
+
+
+.top-nav {
+  width: 100%;
+  background-color: #1d4ed8; 
+  color: white;
+  padding: 14px 25px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  font-size: 17px;
+}
+
+.nav-left {
+  font-weight: bold;
+  font-size: 20px;
+  cursor: pointer;
+}
+
+.nav-right {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+}
+
+.nav-link {
+  cursor: pointer;
+  color: white;
+  font-size: 15px;
+}
+
+.nav-link:hover {
+  text-decoration: underline;
+}
+
+.nav-email {
+  color: white;
+  opacity: 0.9;
+}
+
+.logout-btn {
+  background: white;
+  color: #1d4ed8;
+  border: none;
+  padding: 6px 14px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-weight: bold;
+}
+
+.logout-btn:hover {
+  opacity: 0.85;
+}
+
+
+
+
+.hero-section {
+  background-color: #0f1d3a; 
+  color: white;
+  padding: 80px 20px;
+  text-align: center;
+}
+
+.hero-title {
+  font-size: 36px;
+  margin-top: 15px;
+  margin-bottom: 10px;
+  font-weight: bold;
+}
+
+.hero-desc {
+  max-width: 650px;
+  margin: 15px auto;
+  color: #cbd5e1;
+  font-size: 17px;
+}
+
+.hero-buttons {
+  margin-top: 30px;
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+}
+
+.btn-primary {
+  background-color: #1d4ed8;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-dark {
+  background-color: #1e293b;
+  color: white;
+  padding: 10px 20px;
+  border-radius: 6px;
+  border: none;
+  cursor: pointer;
+}
+
+.btn-primary:hover,
+.btn-dark:hover {
+  opacity: 0.85;
+}
